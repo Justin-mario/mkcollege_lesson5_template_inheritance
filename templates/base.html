@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- The 'title' block lets each child page set its own title -->
+    <title>{% block title %}Student Records App{% endblock %}</title>
+    <!-- We're now linking to a separate CSS file for our styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- The 'content' block will contain the unique content for each page -->
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
